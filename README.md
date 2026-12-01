@@ -53,19 +53,18 @@ Hi, I'm **Rahi Ghodke**, a data science student who loves finding the story hidd
   <tr>
     <td width="33%" valign="top">
       <h3>📈 AI Task Optimizer</h3>
-      <p>One line about the problem you solved and the result.</p>
-      <p><code>Python</code> <code>Pandas</code></p>
+      <p>AI-powered task allocation platform that matches work to employee mood, capacity, and urgency, with ML-based stress monitoring and a Streamlit analytics dashboard..</p>
       <a href="https://github.com/Rahighodke22/ai_task_optimizer">View project →</a>
     </td>
     <td width="33%" valign="top">
-      <h3>🤖 Project Two</h3>
-      <p>One line about the problem you solved and the result.</p>
+      <h3>🤖 AI Medicare</h3>
+      <p>Intelligent healthcare platform using AI/ML for automated diagnostics, patient management, and personalized care recommendations.</p>
       <p><code>Scikit-learn</code> <code>ML</code></p>
       <a href="https://github.com/Rahighodke22/project-2">View project →</a>
     </td>
     <td width="33%" valign="top">
-      <h3>🗄️ Project Three</h3>
-      <p>One line about the problem you solved and the result.</p>
+      <h3>🗄️ Dynamic AI Chatbot</h3>
+      <p>Full-stack AI chatbot built with FastAPI and React, featuring JWT auth, session-based chat, local LLM support via Ollama, and a dark/light themed UI.</p>
       <p><code>SQL</code> <code>MySQL</code></p>
       <a href="https://github.com/Rahighodke22/project-3">View project →</a>
     </td>
