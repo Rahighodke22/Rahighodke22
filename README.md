@@ -20,11 +20,11 @@ Hi, I'm **Rahi Ghodke**, a data science student who loves finding the story hidd
 
 | | |
 |---|---|
-| 🔭 **Working on** | *[your current project]* |
-| 🌱 **Learning** | *[deep learning, SQL optimisation, data visualisation]* |
+| 🔭 **Working on** | *Intelligent Land Record Digitization and Validation System* |
+| 🌱 **Learning** | *Deep Learning, SQL optimisation, Advance Excel, Data Visualisation* |
 | 🎯 **Goal** | Internships and real-world data projects |
-| 💬 **Ask me about** | Python, data analysis, ML basics, SQL |
-| ⚡ **Fun fact** | *[add something personal]* |
+| 💬 **Ask me about** | Python, Data Analysis, ML Basics, SQL |
+| ⚡ **Fun fact** | *I treat cooking like hyperparameter tuning—adjusting the spice ratios until the output reaches peak accuracy* |
 
 ---
 
