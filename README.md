@@ -52,10 +52,10 @@ Hi, I'm **Rahi Ghodke**, a data science student who loves finding the story hidd
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>📈 Project One</h3>
+      <h3>📈 AI Task Optimizer</h3>
       <p>One line about the problem you solved and the result.</p>
       <p><code>Python</code> <code>Pandas</code></p>
-      <a href="https://github.com/Rahighodke22/project-1">View project →</a>
+      <a href="https://github.com/Rahighodke22/ai_task_optimizer">View project →</a>
     </td>
     <td width="33%" valign="top">
       <h3>🤖 Project Two</h3>
